@@ -1,3 +1,9 @@
+## [3.0.31](https://github.com/rvagg/js-ipld-schema-describer/compare/v3.0.30...v3.0.31) (2026-12-01)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#79](https://github.com/rvagg/js-ipld-schema-describer/issues/79)) ([cd30a41](https://github.com/rvagg/js-ipld-schema-describer/commit/cd30a41d54b24217d3c7c1b78cd2311c63f4ce8f))
+
 ## [3.0.30](https://github.com/rvagg/js-ipld-schema-describer/compare/v3.0.29...v3.0.30) (2026-11-02)
 
 ### Trivial Changes
